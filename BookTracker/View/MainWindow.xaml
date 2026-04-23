@@ -1,0 +1,34 @@
+<Window x:Class="BookTracker.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:BookTracker"
+        mc:Ignorable="d"
+        Title="BookTracker" Height="600" Width="900"
+        xmlns:view="clr-namespace:BookTracker.View">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="200"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <StackPanel Grid.Column="0">
+            <Label Content="Konyvek" FontSize="14" FontWeight="Bold"/>
+            <Label Content="Mufaj szuro"/>
+            <ComboBox ItemsSource="{Binding Genres}" SelectedItem="{Binding SelectedGenre}"/>
+            <Button Content="Szures torlese" Command="{Binding ClearFilterCommand}"/>
+            <Separator/>
+            <Label Content="Olvasott Konyvek"/>
+            <Label FontSize="24" Content="{Binding ReadCount}"/>
+        </StackPanel>
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Grid.Column="1">
+            <ItemsControl ItemsSource="{Binding Books}">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <view:BookDisplay Margin="0,3"/>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </ScrollViewer>
+    </Grid>
+</Window>

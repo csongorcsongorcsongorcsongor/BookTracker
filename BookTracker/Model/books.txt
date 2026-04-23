@@ -1,0 +1,13 @@
+The Hobbit;J.R.R. Tolkien;Fantasy;1937;true
+1984;George Orwell;Sci-Fi;1949;true
+The Shining;Stephen King;Thriller;1977;false
+Gone Girl;Gillian Flynn;Mystery;2012;false
+Pride and Prejudice;Jane Austen;Romance;1813;true
+Dune;Frank Herbert;Sci-Fi;1965;false
+The Name of the Wind;Patrick Rothfuss;Fantasy;2007;false
+The Girl with the Dragon Tattoo;Stieg Larsson;Mystery;2005;true
+A Game of Thrones;George R.R. Martin;Fantasy;1996;false
+The Notebook;Nicholas Sparks;Romance;1996;true
+Fahrenheit 451;Ray Bradbury;Sci-Fi;1953;true
+The Da Vinci Code;Dan Brown;Thriller;2003;false
+And Then There Were None;Agatha Christie;Mystery;1939;true
